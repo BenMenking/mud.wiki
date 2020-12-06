@@ -5,15 +5,15 @@ World File Specification
 `
 {
     "room-name" => "<string>", // REQUIRED
-    "spawn" => <boolean>,
+    "spawn" => true || false,
     "description" => "<string>",
     "exits" => {
         "<dir>": {
             "target" => "<string>",
             "description" => "<string>",
-            "flag" => "<string|unrestricted|normal>",
+            "flag" => "UNRESTRICTED|NORMAL",
             "keywords" => [
-                "<keyword1>", 
+                "<string>", 
                 ...
             ],
             "key-name" => "<string>",
