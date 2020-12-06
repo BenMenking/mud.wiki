@@ -2,7 +2,7 @@ World File Specification
 
 # Room File Specification
 
-`
+``
 {
     "room-name" => "<string>", // REQUIRED
     "spawn" => true || false,
