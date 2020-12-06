@@ -1,9 +1,9 @@
 World File Specification
 
-
 # Room File Specification
 
-`{
+`
+{
     "room-name" => "<string>", // REQUIRED
     "spawn" => <boolean>,
     "description" => "<string>",
@@ -30,4 +30,5 @@ World File Specification
      ],
      "terrain" => "<string|indoor>"
 }
+`
 
