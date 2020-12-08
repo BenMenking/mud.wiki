@@ -1,6 +1,6 @@
-World File Specification
+<h1>World File Specification</h1>
 
-# Room File Specification
+<h1>Room File Specification</h1>
 <pre><code>
 {
     "room-name" => "<string>", // REQUIRED
