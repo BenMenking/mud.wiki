@@ -1,7 +1,7 @@
 World File Specification
 
 # Room File Specification
-
+<pre><code>
 {
     "room-name" => "<string>", // REQUIRED
     "spawn" => true || false,
@@ -27,5 +27,6 @@ World File Specification
      ],
      "terrain" => "<INSIDE|FIELD|CITY|FOREST|HILLS|MOUNTAINS|WATER_SWIM|WATER_NOSWIM|UNDERWATER|FLYING>"
 }
+</code></pre>
 
 
