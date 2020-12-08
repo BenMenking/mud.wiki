@@ -24,10 +24,10 @@ World File Specification
     `"oxygen_level" => <integer>,`
     `"light_level" => <integer>,`
     `"env" => [`
-           `"<string|nomob|indoors|peaceful|nomagic>",`
+           `"<nomob|indoors|peaceful|nomagic>",`
             `...`
      `],`
-     `"terrain" => "<string|indoor>"`
+     `"terrain" => "<indoor>"`
 `}`
 
 
